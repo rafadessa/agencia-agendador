@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/cron-ig.js": {
+      "maxDuration": 60
+    }
+  }
+}
